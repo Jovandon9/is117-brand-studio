@@ -144,8 +144,19 @@ npm run check</code></pre>
       <h2>Observed checks</h2>
       <div id="check-results">
         <p>
-          Implementation verification is in progress. Results will be recorded
-          here after testing; no pass is assumed.
+          December 1, 2026: formatting and JavaScript/HTML/CSS lint passed.
+          Three order-logic tests passed. All 16 Chromium browser cases reported
+          passing assertions, including A/B order/reload, shared history,
+          duplicate-submit protection, invalid entries, blocked storage, corrupt
+          history, 375px layout, keyboard selection and axe checks. The Windows
+          runner hung during teardown; Linux CI is the full-suite completion
+          check.
+        </p>
+        <p>
+          Six baseline server tests passed locally; the symlink fixture was
+          blocked by Windows permissions. Live-site order references and final
+          CI result will be added after deployment. Automated accessibility
+          checks do not establish complete accessibility or classmate usability.
         </p>
       </div>
       <h2>Same-shirt classmate test</h2>
