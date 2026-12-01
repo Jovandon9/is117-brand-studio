@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Iced-T Build A/B: two live demo shops, shared code, order-history checks and peer comparison."
+    />
+    <title>ICED-T — Build A/B</title>
+    <link rel="stylesheet" href="checkout.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to record</a>
+    <div class="demo-banner">Classroom demo · Final submission on hold</div>
+    <header class="shop-header">
+      <a href="index.html"
+        ><img
+          src="assets/wordmark.svg"
+          width="175"
+          height="26"
+          alt="ICED-T original storefront"
+      /></a>
+      <nav aria-label="Main navigation">
+        <a href="shop-a.html">Shop A</a><a href="shop-b.html">Shop B</a
+        ><a href="https://github.com/Jovandon9/is117-brand-studio">Code</a>
+      </nav>
+    </header>
+    <main id="main" class="record">
+      <p class="eyebrow">BUILD-002 / December 1, 2026</p>
+      <h1>Build A/B</h1>
+      <p>
+        One white T-shirt. Two ways to shop. The same product, price,
+        validation, order calculation and browser storage in both.
+      </p>
+      <div class="record-links">
+        <a href="shop-a.html">Open version A</a
+        ><a href="shop-b.html">Open version B</a>
+      </div>
+      <p>
+        <strong>A:</strong> product and form alongside each other on wider
+        screens. <strong>B:</strong> product introduction followed by a
+        contained checkout. Both stack on small screens.
+      </p>
+      <h2>Plan and scope</h2>
+      <p>
+        The existing Iced-T audience and modernist identity are preserved. This
+        build extends the earlier temporary bag with simulated checkout. A and B
+        differ in layout, not product facts or validation. The $25 USD unit
+        price and 1–10 quantity limit are assistant-selected demo values, not
+        real product offers.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>User task</th>
+              <th>Check in both layouts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Choose a shirt</td>
+              <td>Allow S/M/L/XL; missing size cannot save an order.</td>
+            </tr>
+            <tr>
+              <td>Choose quantity and see cost</td>
+              <td>
+                2 shirts total $50; quantities 0, 1.5, 11 and blank are invalid.
+                1 and 10 are valid boundaries.
+              </td>
+            </tr>
+            <tr>
+              <td>Try checkout</td>
+              <td>
+                Use a fictional name; blank name is rejected. Show reference and
+                total only after storage succeeds.
+              </td>
+            </tr>
+            <tr>
+              <td>Find a saved order</td>
+              <td>
+                Reload in the same browser; history retains the exact reference,
+                size, quantity and total. Both versions share it.
+              </td>
+            </tr>
+            <tr>
+              <td>Recover and clear</td>
+              <td>
+                Invalid input shows a useful message; correct it and retry.
+                Clear history only after the confirmation control. Storage
+                failure must not claim success.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Storage and limits</h2>
+      <p>
+        Plain HTML, CSS and JavaScript fit the existing static project and
+        GitHub Pages. Shared modules hold product data, validation and
+        persistence; one view module renders both layouts. The original
+        storefront and style guide remain available.
+      </p>
+      <p>
+        Only fictional name, reference, size, quantity, total, layout and date
+        are saved under <code>iced-t:demo-orders:v1</code> in localStorage. The
+        draft form does not persist. History survives reload on this
+        browser/site, not across devices. Clearing site data removes it. Use
+        <strong>Clear demo history</strong> and confirm to remove only this
+        demo’s records. Up to 100 records are retained; further orders require
+        clearing history.
+      </p>
+      <p>
+        No backend, payment processor, address, account, real inventory or
+        delivery. Browser data can be edited by its owner; it is not a real
+        order ledger. Real commerce is saved for later.
+      </p>
+      <h2>Repository and setup</h2>
+      <p>
+        <a href="https://github.com/Jovandon9/is117-brand-studio">Repository</a>
+        ·
+        <a
+          href="https://github.com/Jovandon9/is117-brand-studio/blob/main/SPEC.md"
+          >Existing project record</a
+        >
+        ·
+        <a href="https://github.com/Jovandon9/is117-brand-studio/issues/4"
+          >Build issue #4</a
+        >
+        · <a href="index.html">Earlier storefront</a> ·
+        <a href="styleguide.html">Style guide</a>
+      </p>
+      <pre><code>npm ci
+npm run dev
+# open http://127.0.0.1:5173/build-ab.html
+npm run setup:browser
+npm run check</code></pre>
+      <p>
+        Use Node 22.16+ or 24+. GitHub Actions checks and publishes the static
+        <code>public/</code> directory. Pages must use GitHub Actions as its
+        source.
+      </p>
+      <h2>Observed checks</h2>
+      <div id="check-results">
+        <p>
+          Implementation verification is in progress. Results will be recorded
+          here after testing; no pass is assumed.
+        </p>
+      </div>
+      <h2>Same-shirt classmate test</h2>
+      <p>
+        <strong>Not performed yet.</strong> Give a classmate just one version’s
+        link and this task: “Buy two white shirts in size M using a fictional
+        name. Copy the order reference and total, reload, and find them in
+        history.” Ask them to repeat in the other version without coaching. Also
+        try a missing size and quantity zero. If multiple classmates
+        participate, alternate which version they see first.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Observation</th>
+              <th>A</th>
+              <th>B</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Task completed; reference and total after reload</td>
+              <td>Pending</td>
+              <td>Pending</td>
+            </tr>
+            <tr>
+              <td>Where they hesitated and what they tried</td>
+              <td>Pending</td>
+              <td>Pending</td>
+            </tr>
+            <tr>
+              <td>Invalid-input recovery</td>
+              <td>Pending</td>
+              <td>Pending</td>
+            </tr>
+            <tr>
+              <td>Device, browser, keyboard and elapsed time</td>
+              <td>Pending</td>
+              <td>Pending</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Choice of version</h2>
+      <p>
+        <strong>Assistant recommendation: A, provisionally.</strong> The shirt
+        and order controls stay together on a wide screen, making size, quantity
+        and total easier to compare. B separates the product introduction from
+        checkout but adds scrolling. These are design hypotheses. Jovan’s launch
+        choice and reason remain pending actual classmate observations; this
+        recommendation is not his decision.
+      </p>
+      <h2>Authorship and feedback</h2>
+      <p>
+        Existing learner-approved brand choices are retained in the original
+        record. Codex implemented the shared order modules, layouts, tests and
+        this page. Automated and assistant browser checks are separate from
+        classmate findings and student explanations. No new learning-record
+        excerpts have been published.
+      </p>
+      <p>
+        Record each feedback issue, Jovan’s fix/investigate/defer/decline
+        decision and reason, linked commit/PR, actual check and reviewer retry.
+        Request retry before closing #4. If waiting on a reviewer, record the
+        request and contact Professor Williams; no instructor contact is
+        claimed. Final Canvas submission remains on hold.
+      </p>
+      <p>
+        Implementation follows the
+        <a
+          href="https://keithwilliams.org/is117-demo-days/process/project-plan/#use-the-plan-in-build"
+          >course Build plan guidance</a
+        >.
+      </p>
+    </main>
+    <footer class="shop-footer">ICED-T · Demo orders only</footer>
+  </body>
+</html>
