@@ -6,9 +6,9 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- Stage: `BRAND-001` merged in PR #3; `BUILD-002` demo-order comparison in progress.
+- Stage: `BRAND-001` merged in PR #3; `BUILD-002` A/B demo-order stores published; classmate comparison pending.
 - Current feature: `BUILD-002` — two shared-code storefronts and persistent fake orders.
-- Status: New build and publication requested; final submission on hold; independent peer test pending.
+- Status: PR #5 merged and GitHub Pages publication verified December 3, 2026; final submission on hold; independent peer test pending.
 - Next decision: launch choice after the same-shirt classmate comparison.
 
 ## Product boundary
@@ -97,3 +97,9 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 The December 1 task authorizes extending the original no-persistence baseline with browser-only fake orders. No real commerce is introduced. [Issue #4](https://github.com/Jovandon9/is117-brand-studio/issues/4) tracks size S/M/L/XL, integer quantity 1–10, a fictional $25 unit price, validation, reference/total confirmation, reload history and clearing. Product values are shared across A and B. These are assistant implementation choices for the requested comparison, not invented learner explanations.
 
 A places product and checkout side by side on wide screens; B uses a sequential product/checkout layout. Keep existing brand content and assets identical. Product image and wordmark come from this repository; no new external image or font dependency. The live checkpoint contains the task/check plan and clearly distinguishes automated checks, assistant observations and pending classmate feedback.
+
+## BUILD-002 publication and live check
+
+December 3, 2026: [PR #5](https://github.com/Jovandon9/is117-brand-studio/pull/5) merged; [production CI and publication passed](https://github.com/Jovandon9/is117-brand-studio/actions/runs/47046050535). The direct [Build A/B checkpoint](https://jovandon9.github.io/is117-brand-studio/build-ab.html) records both live versions, setup, assistant checks and pending classmate observations.
+
+Codex placed the same fake order in both layouts: Demo Shopper, M, quantity 2, $50.00. A: ICED-4912B4F0C3F84999; B: ICED-58F53F2B4BE746EE. Exact references and totals remained in the same browser's history after reload; B also displayed A's order. Missing size/name and quantity zero were rejected, then corrected input recovered. These are assistant observations, not a classmate test. Chase was asked to perform the uncoached comparison in [issue #4](https://github.com/Jovandon9/is117-brand-studio/issues/4). Jovan's launch choice and reason remain pending; Campus Marketplace activity does not supply T-shirt A/B test results.
