@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Compare Iced-T layout A. Choose a white tee and place a fictional browser-only demo order."
+    />
+    <title>ICED-T — Shop A</title>
+    <link rel="icon" href="assets/wordmark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="checkout.css" />
+    <script type="module" src="order-app.js"></script>
+  </head>
+  <body data-layout="A">
+    <a class="skip" href="#order-app">Skip to shop</a>
+    <div class="demo-banner">
+      Classroom demo · Fictional information only · No payment or delivery
+    </div>
+    <header class="shop-header">
+      <a href="build-ab.html" aria-label="Iced-T Build A/B"
+        ><img src="assets/wordmark.svg" width="175" height="26" alt="ICED-T"
+      /></a>
+      <nav aria-label="Main navigation">
+        <a href="shop-a.html" aria-current="page">Shop A</a
+        ><a href="shop-b.html">Shop B</a><a href="#history">Order history</a
+        ><a href="build-ab.html">Build A/B</a>
+      </nav>
+    </header>
+    <main id="order-app" tabindex="-1">
+      <noscript
+        >This demo requires JavaScript to calculate totals and save browser-only
+        orders. No order has been placed.</noscript
+      >
+    </main>
+    <footer class="shop-footer">
+      <p>ICED-T · Never Loud. Always Noticed.</p>
+      <a href="index.html">Original storefront</a> ·
+      <a href="styleguide.html">Style guide</a> ·
+      <a href="https://github.com/Jovandon9/is117-brand-studio">Repository</a>
+      <p>
+        Demo history is stored locally, not sent to a shop. No real customer or
+        payment information.
+      </p>
+    </footer>
+  </body>
+</html>

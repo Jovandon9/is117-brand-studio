@@ -6,10 +6,10 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- Stage: `BRAND-001` implemented; awaiting learning-record review and commit/PR handoff.
-- Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Implementation kept; learner review, commit, PR, merge, and optional publishing remain.
-- Next small decision: Name and one-sentence promise for the selected audience.
+- Stage: `BRAND-001` merged in PR #3; `BUILD-002` demo-order comparison in progress.
+- Current feature: `BUILD-002` — two shared-code storefronts and persistent fake orders.
+- Status: New build and publication requested; final submission on hold; independent peer test pending.
+- Next decision: launch choice after the same-shirt classmate comparison.
 
 ## Product boundary
 
@@ -89,3 +89,11 @@ Write a short result and link only evidence that exists. A passing browser check
 ## Later
 
 No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
+
+## BUILD-002 — Build A/B
+
+**Direct checkpoint link:** [Build A/B](https://jovandon9.github.io/is117-brand-studio/build-ab.html). Keep both live layouts, repository/setup, observed checks and choice at that link.
+
+The December 1 task authorizes extending the original no-persistence baseline with browser-only fake orders. No real commerce is introduced. [Issue #4](https://github.com/Jovandon9/is117-brand-studio/issues/4) tracks size S/M/L/XL, integer quantity 1–10, a fictional $25 unit price, validation, reference/total confirmation, reload history and clearing. Product values are shared across A and B. These are assistant implementation choices for the requested comparison, not invented learner explanations.
+
+A places product and checkout side by side on wide screens; B uses a sequential product/checkout layout. Keep existing brand content and assets identical. Product image and wordmark come from this repository; no new external image or font dependency. The live checkpoint contains the task/check plan and clearly distinguishes automated checks, assistant observations and pending classmate feedback.

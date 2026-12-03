@@ -2,7 +2,13 @@
 
 **The same white T-shirt can carry very different meanings.** Develop a brand for it with an AI collaborator, then make those decisions visible in a professional website and a live style guide.
 
-This Iced-T student implementation has a branded storefront and live style guide. The work is on `feature/brand-001`; issue [#2](https://github.com/Jovandon9/is117-brand-studio/issues/2) and [SPEC.md](SPEC.md) record the current decisions. The original setup instructions remain below for classmates starting from the template.
+This Iced-T implementation includes the original branded storefront plus two demo-order layouts.
+
+**Build A/B:** [Both live versions, setup, checks and comparison](https://jovandon9.github.io/is117-brand-studio/build-ab.html).
+
+[Shop A](https://jovandon9.github.io/is117-brand-studio/shop-a.html) · [Shop B](https://jovandon9.github.io/is117-brand-studio/shop-b.html) · [Build issue #4](https://github.com/Jovandon9/is117-brand-studio/issues/4). Both use shared product data and save fictional orders in browser storage; no payment or delivery. See [SPEC.md](SPEC.md). Final submission and classmate results remain pending.
+
+The original setup and first-cycle coaching instructions remain below as historical context. Their temporary-bag description applies to `index.html`; the new `shop-a.html` and `shop-b.html` store demo history until cleared.
 
 **A short record, visible to you:** your AI coach updates [LEARNING.md](LEARNING.md) with brief task-related explanations, observations and help received. It is AI-drafted, not a full transcript, and may be public with your repository. Review it and correct or remove excerpts before they are committed or pushed. Your instructor uses it alongside the project with this [simple three-part rubric](docs/assessment.md); the AI does not assign your grade.
 
