@@ -144,19 +144,36 @@ npm run check</code></pre>
       <h2>Observed checks</h2>
       <div id="check-results">
         <p>
-          December 1, 2026: formatting and JavaScript/HTML/CSS lint passed.
-          Three order-logic tests passed. All 16 Chromium browser cases reported
-          passing assertions, including A/B order/reload, shared history,
-          duplicate-submit protection, invalid entries, blocked storage, corrupt
-          history, 375px layout, keyboard selection and axe checks. The Windows
-          runner hung during teardown; Linux CI is the full-suite completion
-          check.
+          December 3, 2026: <a href="https://github.com/Jovandon9/is117-brand-studio/actions/runs/47046050535">production CI and GitHub Pages publication passed</a>
+          after <a href="https://github.com/Jovandon9/is117-brand-studio/pull/5">PR #5</a> merged.
+          CI completed the repository's formatting, lint, server, order-logic and Chromium checks.
+          This supersedes the earlier local Windows symlink/teardown limitations for suite completion.
         </p>
         <p>
-          Six baseline server tests passed locally; the symlink fixture was
-          blocked by Windows permissions. Live-site order references and final
-          CI result will be added after deployment. Automated accessibility
-          checks do not establish complete accessibility or classmate usability.
+          Codex then performed the same purchase in both live versions using
+          the fictional name Demo Shopper, size M and quantity 2. Both displayed
+          $50.00, and both exact references and totals remained in order history
+          after reloading in the same browser. B also displayed A's saved order.
+          These are assistant observations, not classmate results.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Live version</th><th>Saved reference</th><th>Total</th><th>Observed after reload</th></tr></thead>
+            <tbody>
+              <tr><td>A</td><td>ICED-4912B4F0C3F84999</td><td>$50.00</td><td>Reference, M, quantity 2 and total retained</td></tr>
+              <tr><td>B</td><td>ICED-58F53F2B4BE746EE</td><td>$50.00</td><td>Reference, M, quantity 2 and total retained; A also visible</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          In each live layout, submitting with no size and no name displayed
+          field errors and saved no order. With M and Demo Shopper entered,
+          quantity zero displayed the whole-number error and no confirmation;
+          changing it to 2 recovered and saved the order. The live manual retry
+          covered those cases; other boundary/storage cases remain covered by
+          the automated tests. History belongs to the test browser and will not
+          appear on another device. Automated accessibility checks do not
+          establish complete accessibility or classmate usability.
         </p>
       </div>
       <h2>Same-shirt classmate test</h2>
