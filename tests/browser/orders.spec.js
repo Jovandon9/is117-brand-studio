@@ -10,8 +10,14 @@ for (const variant of ["a", "b"]) {
         .getByRole("button", { name: "Place demo order", exact: true })
         .click();
       await expect(page.locator("#size-error")).toBeVisible();
+      await expect(page.locator("#alias-error")).toBeVisible();
       await expect(page.locator("#history-list li")).toHaveCount(0);
       await page.getByLabel("M", { exact: true }).check();
+      await expect(page.locator("#size-error")).toBeHidden();
+      await expect(page.locator("#alias-error")).toBeVisible();
+      await expect(
+        page.getByLabel("Fictional name", { exact: true }),
+      ).toHaveAttribute("aria-invalid", "true");
       await page
         .getByLabel("Fictional name", { exact: true })
         .fill("Demo Shopper");

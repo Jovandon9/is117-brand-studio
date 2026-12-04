@@ -55,6 +55,7 @@ const confirmation = document.querySelector("#confirmation");
 const submit = form.querySelector('button[type="submit"]');
 const historyStatus = document.querySelector("#history-status");
 let submitted = false;
+let validationStarted = false;
 const input = () => ({
   size: form.querySelector('[name="size"]:checked')?.value,
   quantity: form.elements.quantity.value,
@@ -102,8 +103,11 @@ form.addEventListener("input", () => {
   total.textContent = validateOrder(data).quantity
     ? "—"
     : money(Number(data.quantity) * PRODUCT.priceCents);
-  showErrors({});
-  status.textContent = "";
+  const errors = validationStarted ? validateOrder(data) : {};
+  showErrors(errors);
+  status.textContent = Object.keys(errors).length
+    ? "Check the highlighted fields. No demo order was saved."
+    : "";
   if (submitted) {
     submitted = false;
     submit.disabled = false;
@@ -116,6 +120,7 @@ form.addEventListener("submit", (event) => {
   if (submitted) return;
   const data = input();
   const errors = validateOrder(data);
+  validationStarted = true;
   showErrors(errors);
   if (Object.keys(errors).length) {
     status.textContent =
@@ -144,6 +149,7 @@ form.addEventListener("submit", (event) => {
 
 document.querySelector("#another-order").addEventListener("click", () => {
   form.reset();
+  validationStarted = false;
   submitted = false;
   submit.disabled = false;
   confirmation.hidden = true;

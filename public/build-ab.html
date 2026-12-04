@@ -203,6 +203,52 @@ npm run check</code></pre>
           establish complete accessibility or classmate usability.
         </p>
       </div>
+      <section id="improve-review" aria-labelledby="improve-title">
+        <h2 id="improve-title">Review 4 — Improve</h2>
+        <p>
+          December 4, 2026: Jovan selected version A and requested AI-assisted
+          testing because no classmate has tried it. This is a technical review;
+          the required real-classmate attempt, role swap and same-person retry
+          remain pending.
+        </p>
+        <p>
+          <strong>Observed problem and fix:</strong> Codex submitted the empty
+          form and saw size and name errors. Selecting M then hid both messages,
+          although the name was still blank. The shared form now revalidates
+          after an attempted submission and keeps unresolved errors visible
+          while corrected fields lose their errors. A fresh form does not show
+          premature errors. This change applies to both versions.
+        </p>
+        <p>
+          <strong>Before-change live check:</strong> At a 390 × 844 phone
+          viewport, A saved size M, quantity 2, fictional name Review Four Demo,
+          reference <code>ICED-A89460BAEB9640A2</code> and total $50.00. After
+          reloading, the Order history link revealed the same reference, size,
+          quantity and total. Document width and scroll width both measured 375
+          CSS pixels; no horizontal overflow was observed. Existing history was
+          preserved. Empty submission saved no order and focused size.
+        </p>
+        <p>
+          <strong>Regression plan:</strong> In both layouts, submit empty,
+          choose M, confirm the blank-name message remains, enter a fictional
+          name, try invalid quantities, correct to 2, save and reload the exact
+          reference and $50.00 total. Run the existing keyboard, phone,
+          storage-failure and automated accessibility checks. Results of the
+          post-change CI and live retry will be linked in
+          <a href="https://github.com/Jovandon9/is117-brand-studio/issues/4"
+            >issue #4</a
+          >. These checks do not establish complete accessibility.
+        </p>
+        <p>
+          <strong>Classmate task still needed:</strong> Give the reviewer A
+          without coaching. Ask them to explain the offer, select M and quantity
+          2, use a fictional name, place the demo order, copy its reference and
+          total, reload and find both. Record where they hesitate, swap roles,
+          then have the same person retry after a change based on their
+          observation. Record the actual result in issue #4 and keep it open
+          until the retry.
+        </p>
+      </section>
       <h2>Same-shirt classmate test</h2>
       <p>
         <strong>Not performed yet.</strong> Give a classmate just one version’s
@@ -247,12 +293,12 @@ npm run check</code></pre>
       </div>
       <h2>Choice of version</h2>
       <p>
-        <strong>Assistant recommendation: A, provisionally.</strong> The shirt
-        and order controls stay together on a wide screen, making size, quantity
-        and total easier to compare. B separates the product introduction from
-        checkout but adds scrolling. These are design hypotheses. Jovan’s launch
-        choice and reason remain pending actual classmate observations; this
-        recommendation is not his decision.
+        <strong>Launch choice: A.</strong> Jovan selected A on December 4, 2026.
+        The assistant recommends this layout because the shirt and order
+        controls stay together on a wide screen, making size, quantity and total
+        easier to compare. B separates the product introduction from checkout
+        but adds scrolling. These are assistant design reasons, not measured
+        classmate preference. Jovan’s personal reason has not been recorded.
       </p>
       <h2>Authorship and feedback</h2>
       <p>
