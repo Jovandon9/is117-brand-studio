@@ -12,13 +12,13 @@ const root = document.querySelector("#order-app");
 root.innerHTML = `
   <section class="shop-grid" aria-labelledby="product-title">
     <div class="product-art">
-      <p class="eyebrow">The essential / ICED-T</p>
+      <p class="eyebrow">ICED-T / The signature essential</p>
       <img src="assets/white-shirt.svg" width="800" height="880" alt="Plain white short-sleeved T-shirt">
       <p>White. Simple. Yours to style.</p>
     </div>
     <div class="buy-panel">
       <p class="eyebrow">Layout ${layout} / classroom demo</p>
-      <h1 id="product-title">Never Loud.<br>Always Noticed.</h1>
+      <h1 id="product-title">Never Loud.<br><span>Always Noticed.</span></h1>
       <p class="lead">The classic white T-shirt. Effortless style for evenings, friends, and rooms where first impressions matter.</p>
       <p class="unit-price">${money(PRODUCT.priceCents)} <span>USD per shirt · fictional price</span></p>
       <form id="order-form" novalidate>

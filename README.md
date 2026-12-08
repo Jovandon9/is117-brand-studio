@@ -2,7 +2,7 @@
 
 **The same white T-shirt can carry very different meanings.** Develop a brand for it with an AI collaborator, then make those decisions visible in a professional website and a live style guide.
 
-This Iced-T implementation includes the original branded storefront plus two demo-order layouts.
+This Iced-T implementation includes the original branded storefront plus two demo-order layouts, refreshed with an onyx, champagne-gold and ivory Ruler direction.
 
 **Build A/B:** [Both live versions, setup, checks and comparison](https://jovandon9.github.io/is117-brand-studio/build-ab.html).
 
