@@ -1,12 +1,14 @@
+@import url("brand-tokens.css");
+
 /* Shared brand tokens. Change these after you agree on your brand direction.
    Both the storefront and the live style guide use this file. */
 :root {
-  --color-paper: #f4f1e8;
-  --color-ink: #171a18;
+  --color-paper: var(--ruler-ivory);
+  --color-ink: var(--ruler-onyx);
   --color-muted: #5b6060;
-  --color-line: #c9c6bc;
-  --color-accent: #c9d8ff;
-  --color-soft: #e5e4dc;
+  --color-line: #c9b995;
+  --color-accent: var(--ruler-gold);
+  --color-soft: #e8dcc5;
   --color-white: #fff;
   --color-danger: #992e28;
   --font-body:

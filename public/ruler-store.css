@@ -1,0 +1,128 @@
+.eyebrow {
+  color: var(--ruler-gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.17em;
+}
+
+.primary,
+.record-links a {
+  background: var(--ruler-gold);
+  border-color: var(--ruler-gold);
+  color: var(--ruler-onyx);
+}
+
+/* Ruler direction: composed hierarchy, a luminous product stage and gold actions. */
+body {
+  background: radial-gradient(ellipse at 85% 15%, #68512c24, transparent 50%);
+}
+
+.shop-header {
+  margin-bottom: 38px;
+  border-bottom: 1px solid var(--ruler-line);
+}
+
+.shop-header > a {
+  padding: 16px 22px;
+  background: var(--ruler-ivory);
+  border-bottom: 3px solid var(--ruler-gold);
+}
+
+.shop-header img {
+  display: block;
+}
+
+.shop-header nav a {
+  text-decoration: none;
+  padding: 8px 0;
+}
+
+.primary:hover,
+.record-links a:hover {
+  background: var(--ruler-gold-bright);
+}
+
+.shop-header nav a:hover,
+.shop-header nav [aria-current] {
+  border-bottom: 2px solid var(--ruler-gold);
+}
+
+.product-art,
+body[data-layout="B"] .product-art {
+  background: radial-gradient(ellipse at 50% 35%, #fffaf0, #d9c39b);
+  color: var(--ruler-onyx);
+  border: 1px solid var(--ruler-gold);
+  border-radius: 120px 120px 4px 4px;
+  box-shadow: 0 22px 60px #0004;
+}
+
+.product-art img {
+  filter: drop-shadow(0 16px 10px #33261230);
+}
+
+.product-art p:last-child {
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: clamp(2.7rem, 5vw, 4.8rem);
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+h1 span {
+  color: var(--ruler-gold);
+}
+
+.product-art .eyebrow {
+  margin-top: 28px;
+  color: #4a3820;
+}
+
+.unit-price {
+  color: var(--ruler-gold-bright);
+}
+
+.unit-price span {
+  color: var(--ruler-muted);
+}
+
+.secondary:hover,
+.sizes label:hover {
+  border-color: var(--ruler-gold-bright);
+  background: #352d20;
+}
+
+.buy-panel {
+  padding: 14px 0;
+}
+
+.history {
+  border-top: 3px solid var(--ruler-gold);
+  border-radius: 4px;
+}
+
+.shop-footer {
+  border-top: 1px solid var(--ruler-line);
+  color: var(--ruler-muted);
+}
+
+@media (width >= 761px) {
+  body[data-layout="A"] .product-art {
+    position: sticky;
+    top: 24px;
+  }
+}
+
+@media (width <= 760px) {
+  .shop-header {
+    margin-bottom: 24px;
+  }
+
+  .product-art,
+  body[data-layout="B"] .product-art {
+    border-radius: 70px 70px 4px 4px;
+  }
+}
